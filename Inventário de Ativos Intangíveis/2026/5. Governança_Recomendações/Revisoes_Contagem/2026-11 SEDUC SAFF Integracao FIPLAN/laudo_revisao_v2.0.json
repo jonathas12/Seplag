@@ -1,0 +1,617 @@
+{
+ "titulo": "Laudo Técnico de Revisão de Pontos de Função",
+ "subtitulos": [
+  "SAFF - Alteração da Integração Financeira FIPLAN x SAFF",
+  "Contrato nº 103/2025/UCP/SEDUC - Chamado nº 661830 - Versão 2.0"
+ ],
+ "arquivo_saida": "LAUDO_REVISAO_PF_SAFF_INTEGRACAO_FIPLAN_2026_v2.0",
+ "cidade_data": "Cuiabá/MT, 3 de dezembro de 2026.",
+ "setor": "Análise de Métricas de Software (SSCPG/SAPGD/SEPLAG)",
+ "cards": [
+  [
+   "Contagem da contratada",
+   "25,5 PF",
+   "51 PF de funções afetadas"
+  ],
+  [
+   "Contagem confere?",
+   "Sim",
+   "após os esclarecimentos"
+  ],
+  [
+   "Campo órgão",
+   "Já existente",
+   "sem novo dado no SAFF"
+  ],
+  [
+   "Tamanho da demanda",
+   "25,5 PF",
+   "a aceitar"
+  ]
+ ],
+ "blocos": [
+  [
+   "caixa",
+   "info",
+   "Preâmbulo:",
+   "Este Laudo Técnico de Revisão de Pontos de Função integra uma camada adicional de governança, de natureza consultiva e orientativa, sobre orçamentos e projetos de software medidos em pontos de função (PF). Seu propósito é esclarecer, revisar, conciliar e orientar, de forma imparcial, as áreas de negócio e de tecnologia quanto ao tamanho funcional que fundamenta o esforço, o custo e o prazo de cada demanda, com base nas normas internacionais de medição funcional e no Roteiro de Métricas de Software do SISP.",
+   "Esta é a **versão 2.0** do laudo. A versão 1.0, de 26/11/2026, confirmou a contagem da contratada para o que a especificação descrevia com clareza e deixou uma questão em aberto, o novo campo órgão, com quatro cenários possíveis (25,5 a 32,0 PF). A Unidade de Coordenação do Projeto PADIS/MT, da Secretaria de Estado de Educação (SEDUC-MT), encaminhou as perguntas e os ajustes à contratada e, em 02/12/2026, recebeu os esclarecimentos, a planilha de contagem e a especificação atualizadas, e solicitou a confirmação do cenário aplicável e da contagem."
+  ],
+  [
+   "p",
+   "A pergunta que orienta esta versão é: **com os esclarecimentos da contratada, qual é o tamanho da demanda a ser aceito?** As seções seguintes resumem o que foi pedido, examinam cada resposta da contratada e fecham o número."
+  ],
+  [
+   "secao",
+   "",
+   "1. Identificação"
+  ],
+  [
+   "tabela",
+   [
+    "Item",
+    "Informação"
+   ],
+   [
+    [
+     "Contratante",
+     "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT), Unidade de Coordenação do Projeto PADIS/MT"
+    ],
+    [
+     "Contrato",
+     "Nº 103/2025/UCP/SEDUC (SEDUC-PRO-2025/115789), com serviços sob demanda medidos em pontos de função (Termo de Referência, item 3.3.8)"
+    ],
+    [
+     "Contratada",
+     "Softplan Planejamento e Sistemas S/A"
+    ],
+    [
+     "Sistema medido",
+     "SAFF - Sistema de Administração de Acordos de Financiamento"
+    ],
+    [
+     "Demanda",
+     "Alteração da integração financeira FIPLAN x SAFF (ERS-UNGP-SAFF.2026.0002), chamado nº 661830"
+    ],
+    [
+     "Contagem revisada",
+     "Planilha PPF-UNGP-SAFF.2026.0002 - SEDUC-MT reapresentada em 02/12/2026: projeto de melhoria, contagem detalhada IFPUG, 25,5 PF"
+    ],
+    [
+     "Solicitação",
+     "E-mail da UCP do Projeto PADIS/MT de 19/11/2026 (versão 1.0) e de 02/12/2026 (versão 2.0, com o retorno da contratada)"
+    ],
+    [
+     "Versão anterior",
+     "Laudo Técnico de Revisão de Pontos de Função, versão 1.0, de 26/11/2026"
+    ]
+   ],
+   "Tabela 1 - Identificação",
+   [
+    24,
+    76
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "Por orientação do solicitante, a revisão se limita ao tamanho funcional. O preço do ponto de função, eventuais descontos comerciais, o enquadramento contratual da demanda e os trâmites do projeto não fazem parte deste laudo. Na planilha da contratada, foram examinadas as abas de identificação e sumário (Dados), de funções de dados e de funções de transação; as demais abas (funções de teste, itens não mensuráveis e estimativas de esforço) não têm itens nesta demanda e ficam fora do escopo."
+  ],
+  [
+   "secao",
+   "",
+   "2. O que foi examinado nesta versão"
+  ],
+  [
+   "tabela",
+   [
+    "Documento",
+    "Identificação",
+    "Data",
+    "Uso na revisão"
+   ],
+   [
+    [
+     "E-mail da contratada com os esclarecimentos",
+     "Resposta à UCP PADIS/SEDUC-MT",
+     "02/12/2026",
+     "Respostas sobre o campo órgão (itens 1.1 a 1.3), os ajustes da planilha (2.1 a 2.5) e da ERS (3.1)"
+    ],
+    [
+     "Planilha de contagem reapresentada",
+     "PPF-UNGP-SAFF.2026.0002 - SEDUC-MT",
+     "Contagem de 10/09/2026, reapresentada em 02/12/2026",
+     "Funções, campos, grupos de dados, complexidades, fatores e totais; comparação célula a célula com a versão anterior"
+    ],
+    [
+     "ERS atualizada",
+     "ERS-UNGP-SAFF.2026.0002, versão 1.0",
+     "02/12/2026",
+     "O que a demanda pede; tabela de revisão com data e autoria"
+    ],
+    [
+     "Laudo de revisão, versão 1.0",
+     "Laudo Técnico de Revisão de Pontos de Função",
+     "26/11/2026",
+     "Cenários do campo órgão, perguntas e recomendações"
+    ]
+   ],
+   "Tabela 1 - Documentos examinados na versão 2.0",
+   [
+    28,
+    28,
+    16,
+    28
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "A planilha reapresentada foi comparada célula a célula com a versão examinada no laudo 1.0. As únicas alterações são o número do contrato e o nome da solicitante, que passaram a estar corretos; funções, campos, grupos de dados, complexidades, fórmulas e totais permanecem os mesmos. Na ERS, o conteúdo funcional é o mesmo, e a tabela de revisão passou a ter data (02/12/2026) e autoria."
+  ],
+  [
+   "secao",
+   "",
+   "3. Ponto de função em linguagem simples"
+  ],
+  [
+   "p",
+   "O ponto de função mede o **tamanho do que o sistema entrega ao usuário**, e não as linhas de código, as horas trabalhadas ou a tecnologia usada. É a mesma ideia do metro quadrado em uma obra: a área de um cômodo não depende do material nem do pedreiro. Por isso o PF serve de régua comum entre quem pede, quem desenvolve e quem paga."
+  ],
+  [
+   "p",
+   "A medição olha para dois tipos de coisa que o usuário reconhece:"
+  ],
+  [
+   "tabela",
+   [
+    "Tipo",
+    "O que é",
+    "Peso (PF)",
+    "Exemplo nesta demanda"
+   ],
+   [
+    [
+     "ALI - Arquivo Lógico Interno",
+     "Grupo de dados que o próprio sistema guarda e mantém",
+     "7, 10 ou 15",
+     "Os pagamentos registrados no SAFF"
+    ],
+    [
+     "AIE - Arquivo de Interface Externa",
+     "Grupo de dados de outro sistema que o sistema apenas lê",
+     "5, 7 ou 10",
+     "Os pagamentos, empenhos e dotações lidos do FIPLAN"
+    ],
+    [
+     "EE - Entrada Externa",
+     "Processo que recebe dados e grava ou altera dados do sistema",
+     "3, 4 ou 6",
+     "Importar um pagamento do FIPLAN para o SAFF"
+    ],
+    [
+     "CE - Consulta Externa",
+     "Processo que apresenta dados sem cálculo (consultas, listas)",
+     "3, 4 ou 6",
+     "Uma lista de órgãos para seleção na tela"
+    ],
+    [
+     "SE - Saída Externa",
+     "Processo que apresenta dados com cálculo ou totalização (relatórios)",
+     "4, 5 ou 7",
+     "Não há nesta demanda"
+    ]
+   ],
+   "Tabela 2 - Os cinco tipos de função",
+   [
+    24,
+    34,
+    12,
+    30
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "O peso de cada função (baixa, média ou alta complexidade) depende de quantos campos ela tem e de quantos grupos de dados ela usa. Na contagem detalhada, que é a desta demanda, os campos e os grupos de dados são contados um a um, pela tabela do IFPUG."
+  ],
+  [
+   "subsecao",
+   "3.1 Duas grandezas que não se confundem"
+  ],
+  [
+   "p",
+   "Em uma demanda que altera um sistema existente (projeto de melhoria), há dois números diferentes, e é comum confundi-los:"
+  ],
+  [
+   "tabela",
+   [
+    "Grandeza",
+    "O que mede",
+    "Como se calcula",
+    "Nesta demanda (contratada)"
+   ],
+   [
+    [
+     "Tamanho das funções afetadas (PF IFPUG)",
+     "O tamanho completo de cada função que a demanda tocou, como se fosse construída do zero",
+     "Soma dos pesos das funções pela tabela do IFPUG",
+     "3 AIE x 5 PF + 6 EE x 6 PF = 51 PF"
+    ],
+    [
+     "Tamanho da demanda (PF a aceitar)",
+     "O quanto dessas funções foi efetivamente trabalhado; é o número que se aceita e se mede no contrato",
+     "Tamanho das funções afetadas x fator de impacto do Roteiro SISP",
+     "51 PF x 50% = 25,5 PF"
+    ]
+   ],
+   "Tabela 3 - Tamanho das funções afetadas e tamanho da demanda",
+   [
+    22,
+    30,
+    26,
+    22
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "A analogia é a da reforma: reformar uma cozinha de 12 m² não equivale a construí-la. O fator de impacto traduz essa diferença: função nova vale 100% do seu tamanho; função alterada que a própria contratada desenvolveu, 50%; função excluída, uma fração menor. Uma função nova incluída em uma melhoria entra com 100% nas duas grandezas."
+  ],
+  [
+   "secao",
+   "",
+   "4. Normas, método e a versão do roteiro"
+  ],
+  [
+   "p",
+   "A revisão segue as normas usadas nos laudos de avaliação da SEPLAG:"
+  ],
+  [
+   "lista",
+   [
+    "**ISO/IEC 14143-1**: conceitos gerais da medição de tamanho funcional de software.",
+    "**ISO/IEC 20926:2009**, que incorpora o **Manual de Práticas de Contagem do IFPUG, versão 4.3.1 (CPM 4.3.1)**: regras de identificação das funções e tabelas de complexidade da contagem detalhada.",
+    "**ISO/IEC 24570:2018 (NESMA)**: níveis de contagem indicativa e estimativa, usados quando ainda não há especificação detalhada.",
+    "**Roteiro de Métricas de Software do SISP**: regras do governo federal adotadas pela administração pública para tipos de contagem (desenvolvimento, melhoria, manutenção), fatores de impacto e itens não mensuráveis."
+   ]
+  ],
+  [
+   "caixa",
+   "atencao",
+   "Versão do Roteiro SISP não definida:",
+   "O contrato prevê a medição em pontos de função (item 3.3.8) e remete às normativas estaduais (IN Conjunta SEPLAG/CGE nº 001/2024), mas não indica a versão do Roteiro de Métricas do SISP. A planilha da contratada também não informa a versão e usa fator de 0,3 para exclusão, enquanto a versão 2.3, adotada pela SEPLAG no Contrato nº 014/2022, usa 0,4, indício de regras diferentes. A versão 3.0, a mais recente, traz mudanças técnicas e de critérios. Recomenda-se que contratante e contratada formalizem a versão a ser aplicada, para que todas as contagens do contrato sigam as mesmas regras."
+  ],
+  [
+   "p",
+   "Nesta demanda a diferença de versão não altera o resultado: só há funções alteradas, com fator de 50% nas duas versões em uso, e uma eventual função incluída, com fator de 100%."
+  ],
+  [
+   "secao",
+   "",
+   "5. O que a demanda pede"
+  ],
+  [
+   "p",
+   "O SAFF já importava do FIPLAN os dados de dotação, empenho e pagamento. A demanda adapta essa importação para consumir a API do FIPLAN da SEDUC-MT e inclui **um novo campo de órgão** (ERS, item 2). A importação acontece de duas formas, e as duas foram alteradas:"
+  ],
+  [
+   "lista",
+   [
+    "**Automática (serviço):** duas vezes ao dia, às 6h e às 12h, o sistema busca os dados no FIPLAN e os integra ao SAFF (Regra.001).",
+    "**Manual (tela):** quando um registro tem pendência, o usuário corrige a informação na tela e integra o registro (Regra.001; telas P.001 a P.003)."
+   ]
+  ],
+  [
+   "p",
+   "A ERS informa que as telas de consulta e de detalhamento não mudam e ficam fora do escopo. Pela especificação, portanto, a demanda altera seis processos (três tipos de dado, cada um com importação automática e manual) e a leitura dos três grupos de dados do FIPLAN."
+  ],
+  [
+   "secao",
+   "",
+   "6. A contagem da contratada"
+  ],
+  [
+   "p",
+   "A contagem reapresentada é a mesma examinada na versão 1.0 e pode ser refeita em três passos:"
+  ],
+  [
+   "lista_num",
+   [
+    "**Funções de dados:** três grupos de dados do FIPLAN (pagamento, empenho, dotação) passam a ser lidos da API da SEDUC-MT, agora com o órgão: 3 AIE alterados, de complexidade baixa, 5 PF cada = **15 PF**.",
+    "**Funções de transação:** seis importações (automática e manual de cada tipo) alteradas, todas de complexidade alta: 6 EE x 6 PF = **36 PF**.",
+    "**Tamanho da demanda:** 15 + 36 = 51 PF de funções afetadas; todas alteradas, em produto da própria contratada, com fator de 50%: **51 x 50% = 25,5 PF**."
+   ]
+  ],
+  [
+   "tabela",
+   [
+    "Função",
+    "Contratada",
+    "Verificação do analista",
+    "Resultado"
+   ],
+   [
+    [
+     "Pagamento - FIPLAN",
+     "AIE alterado, baixa, 5 PF",
+     "O SAFF passa a ler o órgão retornado pela API do FIPLAN",
+     "✅ Confere"
+    ],
+    [
+     "Empenho - FIPLAN",
+     "AIE alterado, baixa, 5 PF",
+     "Idem",
+     "✅ Confere"
+    ],
+    [
+     "Dotação - FIPLAN",
+     "AIE alterado, baixa, 5 PF",
+     "Idem",
+     "✅ Confere"
+    ],
+    [
+     "Importar pagamento (automática e manual)",
+     "2 EE alteradas, >15 DER, 7 ALR, alta, 6 PF cada",
+     "Processos distintos; complexidade alta com ou sem o arquivo de importação",
+     "✅ Confere"
+    ],
+    [
+     "Importar empenho (automática e manual)",
+     "2 EE alteradas, 5-15 DER, 6 ALR, alta, 6 PF cada",
+     "Idem",
+     "✅ Confere"
+    ],
+    [
+     "Importar dotação (automática e manual)",
+     "2 EE alteradas, 5-15 DER, 5 ALR, alta, 6 PF cada",
+     "Idem",
+     "✅ Confere"
+    ]
+   ],
+   "Tabela 2 - Verificação da contagem da contratada",
+   [
+    24,
+    26,
+    34,
+    16
+   ],
+   null,
+   null
+  ],
+  [
+   "secao",
+   "",
+   "7. As respostas da contratada"
+  ],
+  [
+   "subsecao",
+   "7.1 O campo órgão"
+  ],
+  [
+   "tabela",
+   [
+    "Pergunta do laudo 1.0",
+    "Resposta da contratada (02/12/2026)",
+    "Análise"
+   ],
+   [
+    [
+     "O órgão é apenas filtro ou é gravado no SAFF?",
+     "É consultado na API do FIPLAN em cada importação e gravado no SAFF com os dados importados de pagamento, empenho e dotação; a contagem considera a alteração dos três AIE e o reflexo na gravação.",
+     "O órgão é usado para selecionar os dados da SEDUC-MT na API e é guardado no SAFF. O dado, porém, já existe na fronteira do SAFF (ver abaixo)."
+    ],
+    [
+     "A tela de importação manual ganhou uma lista de órgãos?",
+     "Não. Conforme o protótipo da ERS, não há campo de seleção de órgão.",
+     "Não há consulta (CE) nova: cenário 4 descartado."
+    ],
+    [
+     "Outras funções passaram a usar ou exibir o órgão?",
+     "Não. O escopo se restringe ao processo de importação financeira.",
+     "Nenhuma outra função entra na contagem."
+    ]
+   ],
+   "Tabela 3 - Respostas sobre o campo órgão",
+   [
+    26,
+    38,
+    36
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "Com a resposta, o cenário 1 do laudo 1.0 (órgão apenas como filtro, sem gravação) fica superado, porque o valor é gravado. A questão passa a ser se a gravação acrescenta um dado novo ao SAFF (cenário 2, 29,0 PF) ou se repete um dado que o sistema já mantém (cenário 3, 25,5 PF)."
+  ],
+  [
+   "p",
+   "A especificação e a própria planilha mostram que o **Órgão/Setor já é um dado do SAFF**: as importações de empenho (P.002) e de dotação (P.003) validam se o órgão/setor importado está cadastrado no SAFF (\"Órgão/setor não encontrado no SAFF\"); a importação de pagamento (P.001) valida a combinação de ano, órgão/setor, fonte, projeto/atividade e rubrica cadastrada para o contrato; e a planilha da contratada lista o grupo de dados Órgão/Setor entre os arquivos referenciados pelas importações de empenho e de dotação. O órgão trazido da API, portanto, é o mesmo dado que o SAFF já guarda e usa em outros módulos e telas."
+  ],
+  [
+   "p",
+   "Pelas regras de análise de pontos de função, um grupo de dados só é alterado quando ganha ou perde campos reconhecidos pelo usuário. Campo que já existe na fronteira não é contado de novo, para não medir duas vezes a mesma funcionalidade; e o uso do órgão como critério de seleção na API já está embutido nos AIE e nas transações de importação, que foram contados como alterados. **Aplica-se o cenário 3: o tamanho da demanda é o da contratada, 25,5 PF.**"
+  ],
+  [
+   "subsecao",
+   "7.2 Os ajustes da planilha e da ERS"
+  ],
+  [
+   "tabela",
+   [
+    "Item do laudo 1.0",
+    "Resposta da contratada",
+    "Situação",
+    "Efeito no tamanho"
+   ],
+   [
+    [
+     "Contrato registrado como 661830 (nº do chamado)",
+     "Corrigido para 103/2025/UCP/SEDUC",
+     "✅ Atendido",
+     "0"
+    ],
+    [
+     "Grafia do nome da solicitante",
+     "Corrigida",
+     "✅ Atendido",
+     "0"
+    ],
+    [
+     "Data, autoria e aprovação na tabela de revisão da ERS",
+     "Preenchida a tabela de revisão (02/12/2026, autoria da contratada)",
+     "✅ Atendido; o campo de aprovação não aparece na versão recebida",
+     "0"
+    ],
+    [
+     "Tabelas temporárias do importador entre os arquivos referenciados das EE",
+     "A contratada esclarece que \"Importação FIPLAN\" é arquivo lógico do sistema, não estrutura temporária",
+     "✅ Esclarecimento aceito: o arquivo guarda os registros com pendência que o usuário corrige e integra manualmente (Regra.001); com ou sem ele, as EE continuam de complexidade alta",
+     "0"
+    ],
+    [
+     "Fórmulas do resumo das funções de transação",
+     "As fórmulas já totalizam as seis EE; a pontuação consta na íntegra",
+     "✅ Esclarecimento aceito para o total: 36 PF de funções afetadas e 18,0 PF de demanda estão corretos. Os contadores de quantidade do resumo (QTDE) continuam mostrando zero, porque começam na linha 23",
+     "0"
+    ],
+    [
+     "Totalização na aba Sumário",
+     "A consolidação é feita na aba Dados, que soma funções de dados e de transação",
+     "✅ Esclarecimento aceito: a aba Dados totaliza 25,5 PF; a aba Sumário é oculta e auxiliar",
+     "0"
+    ]
+   ],
+   "Tabela 4 - Ajustes solicitados e respostas",
+   [
+    26,
+    30,
+    32,
+    12
+   ],
+   null,
+   null
+  ],
+  [
+   "p",
+   "A contratada registra ainda que eventual desconto é de natureza comercial, aplicado na cobrança, e não compõe a medição. O registro é coerente com o escopo deste laudo, que trata apenas do tamanho funcional."
+  ],
+  [
+   "secao",
+   "",
+   "8. Conciliação"
+  ],
+  [
+   "tabela",
+   [
+    "Item",
+    "O que a contratada contou",
+    "O que a revisão constatou",
+    "Por quê",
+    "Efeito no tamanho da demanda"
+   ],
+   [
+    [
+     "Leitura dos dados do FIPLAN (3 AIE)",
+     "3 AIE alterados: 15 PF de funções afetadas, 7,5 PF de demanda",
+     "✅ Confere",
+     "A importação passou a ler a API do FIPLAN da SEDUC-MT, com o órgão",
+     "0"
+    ],
+    [
+     "Importações automáticas e manuais (6 EE)",
+     "6 EE alteradas: 36 PF de funções afetadas, 18,0 PF de demanda",
+     "✅ Confere",
+     "Seis processos distintos, todos alterados, de complexidade alta",
+     "0"
+    ],
+    [
+     "Pagamento do SAFF (ALI)",
+     "Não contado",
+     "✅ Confere",
+     "O órgão gravado já existe no SAFF (Órgão/Setor); campo repetido não é contado",
+     "0"
+    ],
+    [
+     "Lista de órgãos (CE)",
+     "Não contada",
+     "✅ Confere",
+     "Não há lista nova na tela (resposta 1.2)",
+     "0"
+    ],
+    [
+     "Outras funções afetadas",
+     "Nenhuma",
+     "✅ Confere",
+     "Escopo restrito à importação financeira (resposta 1.3)",
+     "0"
+    ],
+    [
+     "**Total**",
+     "**51 PF de funções afetadas; 25,5 PF de demanda**",
+     "**51 PF de funções afetadas; 25,5 PF de demanda**",
+     "",
+     "**0**"
+    ]
+   ],
+   "Tabela 5 - Conciliação da contagem",
+   [
+    20,
+    22,
+    16,
+    26,
+    16
+   ],
+   null,
+   [
+    5
+   ]
+  ],
+  [
+   "p",
+   "A contagem revisada consta da planilha APF-SAFF-Integracao-FIPLAN-v2.0, no modelo institucional, que acompanha este laudo e substitui, para fins de aceite, as quatro planilhas de cenário da versão 1.0."
+  ],
+  [
+   "subsecao",
+   "8.1 Recomendações"
+  ],
+  [
+   "lista_num",
+   [
+    "**À contratante (UCP PADIS/SEDUC-MT):** aceitar o tamanho de 25,5 PF para a demanda ERS-UNGP-SAFF.2026.0002; registrar a aprovação da ERS pela área demandante; formalizar com a contratada a versão do Roteiro de Métricas do SISP aplicável ao contrato, recomendação da versão 1.0 que não foi objeto da resposta.",
+    "**À contratada (Softplan):** nas próximas contagens, iniciar os contadores de quantidade do resumo das funções de transação na primeira linha de funções, para que o resumo mostre as quantidades corretas, e registrar na própria ERS como cada campo novo é tratado (filtro, gravação, campo existente), o que evita novas rodadas de esclarecimento.",
+    "**À área financeira e à fiscalização do contrato:** atestar 25,5 PF como tamanho da demanda; descontos comerciais, quando houver, são aplicados na cobrança, sobre esse tamanho."
+   ]
+  ],
+  [
+   "secao",
+   "",
+   "9. Conclusão"
+  ],
+  [
+   "caixa",
+   "conclusao",
+   "Conclusão:",
+   "Com os esclarecimentos de 02/12/2026, a questão do campo órgão está resolvida: o órgão é lido da API do FIPLAN e gravado no SAFF, mas é o mesmo dado Órgão/Setor que o sistema já mantém e usa nas importações, sem lista nova nem outras funções afetadas. Campo repetido não é contado, e o uso do órgão na seleção dos dados já está nos AIE e nas importações contados como alterados. A contagem da contratada está correta: 3 AIE e 6 EE alterados, 51 PF de funções afetadas e **25,5 PF de tamanho da demanda**, com fator de impacto de 50%. Os ajustes formais pedidos foram atendidos ou esclarecidos sem efeito no tamanho."
+  ],
+  [
+   "p",
+   "Este laudo tem caráter técnico, consultivo e orientativo, se limita aos documentos das Tabelas 1 e 4 e substitui a versão 1.0 quanto ao tamanho a aceitar."
+  ]
+ ],
+ "responsavel": {
+  "rotulo": "Responsável técnico pela revisão",
+  "nome": "Jonathas Gomes Marques",
+  "linhas": [
+   "Analista de métricas de software (Análise de Pontos de Função)",
+   "Gerente de projetos e cientista de dados (CPPTI/SSCPG/SAPGD/SEPLAG)",
+   "Matrícula 280193",
+   "Cuiabá/MT, 3 de dezembro de 2026."
+  ]
+ }
+}
